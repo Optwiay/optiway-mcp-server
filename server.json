@@ -3,7 +3,7 @@
   "name": "io.optiway/route-planner",
   "title": "Optiway Route Planner",
   "description": "Optimize multi-stop delivery routes: up to 20 stops, time windows, Excel import, map, driver link.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://optiway.io/ai-route-planner/",
   "icons": [
     {
